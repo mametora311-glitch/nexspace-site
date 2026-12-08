@@ -53,6 +53,6 @@ export const companyHistory: CompanyMilestone[] = [
     period: "2026年11月",
     title: "ハッカソン完遂・自律防衛『AIMS』公開・技術発信強化",
     description:
-      "『Built with Claude: Japan 2026』にて2日間での実装を完遂。Rust製自律防衛システム『AIMS』ショーケースをGitHubで公開し、Zennにて技術論文・記事を発表。Windows向け超軽量画面OFF＆消音ユーティリティ『ZeLux』をGitHubでOSS公開、Microsoft Storeへ提出。",
+      "『Built with Claude: Japan 2026』にて2日間での実装を完遂。Rust製自律防衛システム『AIMS』ショーケースをGitHubで公開し、Zennにて技術論文・記事を発表。",
   },
 ];
