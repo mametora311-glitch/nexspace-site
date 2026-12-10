@@ -95,34 +95,43 @@ export default function CyberAiDefensePage() {
   return (
     <div className="w-full py-12 md:py-20">
       <section className="mb-14 border-l-4 border-sky-500 pl-4 md:pl-6">
+        <div className="mb-4 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm leading-relaxed text-emerald-950">
+          本製品は正式名称 <strong>NEXSPACE AIMS</strong> へ名称変更し、Microsoft Store にて公開いたしました。技術詳細・検証資料は GitHub リポジトリにて引き続き掲載中です。
+        </div>
         <div className="flex flex-wrap items-center gap-2">
           <p className="text-sm font-bold text-sky-700">{lifecycleLabels[product.lifecycle]}</p>
         </div>
         <h1 className="mt-3 text-4xl font-bold tracking-tight text-slate-950 md:text-6xl">{product.name}</h1>
         <p className="mt-3 text-lg font-semibold text-slate-600">
-          クラウドにも会話型LLMにも頼らず、完全ローカルで検知・判定・自律隔離する。
+          クラウドにも会話型LLMにも頼らず、完全ローカルで検知・判定・自律隔離する（GitHub リポジトリにて技術詳細掲載中）。
         </p>
         <p className="mt-2 text-sm font-semibold uppercase tracking-wider text-slate-500">{product.subtitle}</p>
         <p className="mt-6 max-w-3xl text-base leading-relaxed text-slate-700 md:text-lg">
           {product.description}
         </p>
         <p className="mt-4 text-sm font-bold text-slate-500">
-          技術基盤: Rust ネイティブバックエンド + Tauri v2 + React / TypeScript + ローカル非言語AI ｜ 初回対応OS: Windows 11 / 10（実機E2E検証済み）
+          技術基盤: Rust ネイティブバックエンド + Tauri v2 + React / TypeScript + ローカル非言語AI ｜ 製品版: NEXSPACE AIMS（Microsoft Store 公開中）
         </p>
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link
+            href="/products/aims"
+            className="rounded-full bg-emerald-600 px-6 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-emerald-700"
+          >
+            NEXSPACE AIMS 公式製品ページを見る
+          </Link>
           <a
             href={repoHref}
             target="_blank"
             rel="noreferrer"
             className="rounded-full bg-sky-600 px-6 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-sky-700"
           >
-            GitHub Public Showcaseを見る
+            GitHub リポジトリで詳細・検証資料を見る
           </a>
           <Link
-            href="/consultation?product=cyber-ai-defense"
-            className="rounded-full bg-slate-950 px-6 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-slate-800"
+            href="/legal/privacy/aims"
+            className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-sky-500 hover:text-sky-700"
           >
-            法人導入・OEM相談
+            プライバシーポリシー
           </Link>
           <Link
             href="/products"
@@ -225,13 +234,19 @@ export default function CyberAiDefensePage() {
             法人環境への導入、OEM連携、機能カスタマイズ、NDAベースの監査については導入相談よりお問い合わせください。
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href="/products/aims"
+              className="rounded-full bg-emerald-600 px-5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-emerald-700"
+            >
+              NEXSPACE AIMS 公式製品ページへ
+            </Link>
             <a
               href={repoHref}
               target="_blank"
               rel="noreferrer"
               className="rounded-full bg-sky-600 px-5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-sky-700"
             >
-              GitHub リポジトリへ
+              GitHub リポジトリで詳細を見る
             </a>
             <Link
               href="/consultation?product=cyber-ai-defense"

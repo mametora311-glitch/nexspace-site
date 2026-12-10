@@ -48,23 +48,23 @@ export type Product = {
 export const products: Product[] = [
   {
     slug: "cyber-ai-defense",
-    name: "自律型サイバーAI防御システム",
-    subtitle: "Autonomous Cyber AI Defense System",
+    name: "NEXSPACE AIMS（旧称：自律型サイバーAI防御システム）",
+    subtitle: "Autonomous Cyber AI Defense System (Technical Showcase)",
     category: "new_release",
     lifecycle: "public_showcase",
     shortDescription:
-      "外部LLMやクラウドAPIに依存せず、完全ローカル完結でOS監視・脅威検知・2段AI判定・自律隔離・SHA-256監査記録・脆弱性診断を実行する次世代サイバー防御デスクトップシステム。",
+      "NEXSPACE AIMS の技術検証・ホワイトペーパー・隔離チャレンジ資料を GitHub リポジトリにて公開中。製品版デスクトップアプリは「NEXSPACE AIMS」として Microsoft Store にて公開しています。",
     description:
-      "自律型サイバーAI防御システムは、Rustネイティブバックエンドとローカル非言語AI（処理AI: Isolation Forest × 判定AI: Jev型MLP＋キルチェーン相関）により、クラウド非依存でリアルタイムOS監視・深層バイナリフォレンジック・自律隔離・改ざん検知付き監査証跡を実現するデスクトップ防御基盤です。",
+      "NEXSPACE AIMS（旧称：自律型サイバーAI防御システム）の設計詳細・アーキテクチャ白書・検証資料を GitHub リポジトリにて掲載しています。製品版は「NEXSPACE AIMS」として Microsoft Store にて公開中です。",
     href: "/products/cyber-ai-defense",
-    ctaLabel: "詳細・検証情報を見る",
+    ctaLabel: "GitHub リポジトリで詳細を見る",
     ctaHref: "/products/cyber-ai-defense",
-    showOnHome: true,
-    showOnProducts: true,
+    showOnHome: false,
+    showOnProducts: false,
     priority: -1,
     aliases: ["自律型サイバーAI防御システム", "サイバーAI防御", "-AI-Public", "Autonomous Cyber AI Defense"],
     storeUrl: "https://github.com/NEXSPACE-y/-AI-Public",
-    priceLabel: "Public Showcase 公開中 / 法人導入・OEM相談対応",
+    priceLabel: "GitHub リポジトリにて技術詳細・検証資料を掲載中（製品版は NEXSPACE AIMS として Microsoft Store 公開中）",
   },
   {
     slug: "aims-engine",

@@ -10,7 +10,7 @@ export const footerSections = [
   {
     title: "Products",
     links: [
-      { href: "/products/cyber-ai-defense", label: "自律型サイバーAI防御システム" },
+      { href: "/products/aims", label: "NEXSPACE AIMS" },
       { href: "/products/aims-engine", label: "AIMS v0.2（aims-engine）" },
       { href: "/products/jibunsite", label: "じぶんサイト" },
       { href: "/products/denki-scope", label: "Denki Scope" },
