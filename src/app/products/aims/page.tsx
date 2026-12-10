@@ -143,6 +143,14 @@ export default function AimsProductPage() {
           >
             プライバシーポリシー
           </Link>
+          <a
+            href="https://github.com/NEXSPACE-y/-AI-Public"
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-emerald-600 hover:text-emerald-700"
+          >
+            GitHub リポジトリで技術詳細を見る
+          </a>
           <Link
             href="/products"
             className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-emerald-600 hover:text-emerald-700"
