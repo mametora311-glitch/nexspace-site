@@ -87,6 +87,27 @@ export const products: Product[] = [
     priceLabel: "Public Showcase 公開中 / 法人導入・OEM相談対応",
   },
   {
+    slug: "aims",
+    name: "NEXSPACE AIMS",
+    subtitle: "Ultra-Lightweight Local Protected-Folder Integrity & Anomaly Shield",
+    category: "store_app",
+    lifecycle: "store_available",
+    shortDescription:
+      "外部クラウドやLLMに依存せず完全ローカルで完結する、超軽量・自律型の重要フォルダ保護＆異常挙動検知エンジン。改ざん即時復元・SHA-256ハッシュチェーン監査・トレイ常駐に対応。",
+    description:
+      "NEXSPACE AIMSは、外部の会話型AI（LLM）やクラウドサーバーへ一切データを送信せず、お使いのWindows PC内部だけで「重要フォルダのリアルタイム保護・即時自動復元」「ローカル非言語AIによる異常挙動監視」「SHA-256ハッシュチェーン監査ログ記録」を実行する超軽量セキュリティ・整合性保護アプリです。",
+    href: "/products/aims",
+    ctaLabel: "詳細・使い方を見る",
+    ctaHref: "/products/aims",
+    showOnHome: true,
+    showOnProducts: true,
+    priority: -3,
+    isNew: true,
+    aliases: ["NEXSPACE AIMS", "AIMS", "重要領域保護", "改ざん防止", "ShadowStore", "SHA-256監査ログ"],
+    storeUrl: "https://apps.microsoft.com/detail/9MVC14FCRH31?hl=ja-jp&gl=JP",
+    priceLabel: "買い切り ¥1,000（$6.99 / 外部API・月額課金なし）",
+  },
+  {
     slug: "aibridge",
     name: "AI Bridge",
     subtitle: "Cross-AI Local Memory Bridge for Windows & Browsers",
