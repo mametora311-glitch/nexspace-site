@@ -6,7 +6,9 @@ const currentProducts = products
   .filter((product) => product.showOnProducts)
   .sort((a, b) => a.priority - b.priority);
 
-const newReleases = currentProducts.filter((product) => product.category === "new_release");
+const newReleases = currentProducts.filter(
+  (product) => product.category === "new_release" || product.isNew,
+);
 const storeApps = currentProducts.filter((product) => product.category === "store_app");
 const iosApps = currentProducts.filter((product) => product.category === "ios_app");
 const flagship = currentProducts.filter((product) => product.category === "flagship");

@@ -101,7 +101,7 @@ export const products: Product[] = [
     ctaHref: "/products/aibridge",
     showOnHome: true,
     showOnProducts: true,
-    priority: 1,
+    priority: -2,
     isNew: true,
     aliases: ["AI Bridge", "AIBridge", "AIブリッジ", "クロスAIメモリ", "MCP記憶共有"],
     storeUrl: "https://apps.microsoft.com/detail/9PKZWH31VPFJ?hl=ja-jp&gl=JP",
