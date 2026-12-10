@@ -14,10 +14,8 @@ const product = products.find((item) => item.slug === "aibridge");
 const MS_STORE_URL = "https://apps.microsoft.com/detail/9PKZWH31VPFJ?hl=ja-jp&gl=JP";
 const CHROME_STORE_URL =
   "https://chromewebstore.google.com/detail/lmeimkkckipddnopfphemgjdoakkjdoe";
-// Microsoft Edge アドオン公開後に URL とフラグを更新すると直接リンクボタンに切り替わります。
-const EDGE_STORE_URL = "https://microsoftedge.microsoft.com/addons/";
-const IS_EDGE_LIVE = false;
-const IS_CHROME_LIVE = false;
+// Edge アドオンの個別詳細 URL へ差し替える場合は下の 1 行のみ変更してください。
+const EDGE_STORE_URL = "https://microsoftedge.microsoft.com/addons/search/AI%20Bridge?hl=ja-JP";
 
 const mcpApps = [
   {
@@ -126,23 +124,22 @@ export default function AiBridgeProductPage() {
           >
             Microsoft Store で入手（本体アプリ）
           </a>
-          {IS_CHROME_LIVE ? (
-            <a
-              href={CHROME_STORE_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-emerald-600 hover:text-emerald-700"
-            >
-              Chrome ウェブストア（無料拡張）
-            </a>
-          ) : (
-            <a
-              href="#browser-extension"
-              className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-emerald-600 hover:text-emerald-700"
-            >
-              Chrome / Edge 拡張の導入手順を見る
-            </a>
-          )}
+          <a
+            href={CHROME_STORE_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-emerald-600 hover:text-emerald-700"
+          >
+            Chrome ウェブストア（無料拡張）
+          </a>
+          <a
+            href={EDGE_STORE_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-emerald-600 hover:text-emerald-700"
+          >
+            Edge アドオン（無料拡張）
+          </a>
           <Link
             href="/legal/privacy/aibridge"
             className="rounded-full border border-slate-300 bg-white px-6 py-3 text-center text-sm font-bold text-slate-900 transition-colors hover:border-emerald-600 hover:text-emerald-700"
@@ -214,48 +211,30 @@ export default function AiBridgeProductPage() {
               Chrome ウェブストアの「AI Bridge」ページから「Chrome に追加」をクリックします。
             </p>
             <div className="mt-3">
-              {IS_CHROME_LIVE ? (
-                <a
-                  href={CHROME_STORE_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
-                >
-                  Chrome ウェブストアを開く
-                </a>
-              ) : (
-                <div className="space-y-1 text-xs text-slate-600">
-                  <p className="font-semibold text-amber-800">現在 Chrome ウェブストア審査中です（公開準備中）</p>
-                  <p>
-                    公開予定ストア URL：
-                    <a href={CHROME_STORE_URL} target="_blank" rel="noreferrer" className="ml-1 text-emerald-700 underline break-all">
-                      {CHROME_STORE_URL}
-                    </a>
-                  </p>
-                </div>
-              )}
+              <a
+                href={CHROME_STORE_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
+              >
+                Chrome ウェブストアを開く
+              </a>
             </div>
           </div>
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
             <p className="text-sm font-bold text-slate-950">Microsoft Edge をお使いの場合</p>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-700">
-              Microsoft Edge アドオンの「AI Bridge」ページから「取得」をクリックします。
+              Microsoft Edge アドオンの「AI Bridge」（提供元：NEXSPACE）ページから「取得」をクリックします。
             </p>
             <div className="mt-3">
-              {IS_EDGE_LIVE ? (
-                <a
-                  href={EDGE_STORE_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
-                >
-                  Edge アドオンストアを開く
-                </a>
-              ) : (
-                <p className="text-xs font-semibold text-amber-800">
-                  現在 Microsoft Edge アドオン審査中です。審査通過次第、この欄に直通インストールリンクを掲載します。
-                </p>
-              )}
+              <a
+                href={EDGE_STORE_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
+              >
+                Edge アドオンストアで「AI Bridge」を探す
+              </a>
             </div>
           </div>
         </div>
