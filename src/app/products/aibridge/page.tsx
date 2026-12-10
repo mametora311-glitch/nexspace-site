@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "7日間の無料試用が終わるとどうなりますか？",
-    a: "Microsoft Store の標準試用機能により、7日経過後は購入案内が表示されます。保存済みのローカル DB データは PC 内にそのまま残るため、買い切り版（¥3,980）をご購入いただければ続きからそのままご利用いただけます。",
+    a: "Microsoft Store の標準試用機能により、7日経過後は購入案内が表示されます。保存済みのローカル DB データは PC 内にそのまま残るため、買い切り版（¥3,950）をご購入いただければ続きからそのままご利用いただけます。",
   },
 ];
 
@@ -112,7 +112,7 @@ export default function AiBridgeProductPage() {
           {product.description}
         </p>
         <p className="mt-4 text-sm font-bold text-slate-700">
-          本体アプリ（Windows）：7日間無料試用 ／ 買い切り ¥3,980　・　ブラウザ拡張機能（Chrome / Edge）：無料
+          本体アプリ（Windows）：7日間無料試用 ／ 買い切り ¥3,950　・　ブラウザ拡張機能（Chrome / Edge）：無料
         </p>
 
         <div className="mt-8 flex flex-wrap gap-3">

@@ -126,7 +126,7 @@ export const products: Product[] = [
     isNew: true,
     aliases: ["AI Bridge", "AIBridge", "AIブリッジ", "クロスAIメモリ", "MCP記憶共有"],
     storeUrl: "https://apps.microsoft.com/detail/9PKZWH31VPFJ?hl=ja-jp&gl=JP",
-    priceLabel: "7日間無料試用 / 買い切り ¥3,980（ブラウザ拡張は無料）",
+    priceLabel: "7日間無料試用 / 買い切り ¥3,950（ブラウザ拡張は無料）",
   },
   {
     slug: "jibunsite",
