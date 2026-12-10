@@ -87,6 +87,27 @@ export const products: Product[] = [
     priceLabel: "Public Showcase 公開中 / 法人導入・OEM相談対応",
   },
   {
+    slug: "aibridge",
+    name: "AI Bridge",
+    subtitle: "Cross-AI Local Memory Bridge for Windows & Browsers",
+    category: "store_app",
+    lifecycle: "store_available",
+    shortDescription:
+      "ChatGPT・Claude・GeminiやデスクトップAI開発ツール（MCP）の会話履歴をPC内SQLite DBで管理し、別AIへの切り替え時に関連記憶だけを自動補完するアプリ。",
+    description:
+      "AI Bridgeは、複数のAIを使い分ける際に毎回前提や過去会話を説明し直す手間をなくすWindowsデスクトップアプリ＆無料ブラウザ拡張機能です。会話履歴の保存・検索はPC内のローカルSQLite DBで完結し、送信時に関連する過去文脈だけを自動引き継ぎします。",
+    href: "/products/aibridge",
+    ctaLabel: "詳細・使い方を見る",
+    ctaHref: "/products/aibridge",
+    showOnHome: true,
+    showOnProducts: true,
+    priority: 1,
+    isNew: true,
+    aliases: ["AI Bridge", "AIBridge", "AIブリッジ", "クロスAIメモリ", "MCP記憶共有"],
+    storeUrl: "https://apps.microsoft.com/detail/9PKZWH31VPFJ?hl=ja-jp&gl=JP",
+    priceLabel: "7日間無料試用 / 買い切り ¥3,980（ブラウザ拡張は無料）",
+  },
+  {
     slug: "jibunsite",
     name: "じぶんサイト / JibunSite",
     subtitle: "Local Page Builder for Windows",
