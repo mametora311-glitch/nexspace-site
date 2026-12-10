@@ -9,7 +9,9 @@ const homeProducts = products
   .filter((product) => product.showOnHome)
   .sort((a, b) => a.priority - b.priority);
 
-const newReleaseProducts = homeProducts.filter((product) => product.category === "new_release");
+const newReleaseProducts = homeProducts.filter(
+  (product) => product.category === "new_release" || product.isNew,
+);
 const storeProducts = homeProducts.filter((product) => product.category === "store_app");
 const iosProducts = homeProducts.filter((product) => product.category === "ios_app");
 const businessProducts = homeProducts.filter((product) => (
