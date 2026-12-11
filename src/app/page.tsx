@@ -28,6 +28,13 @@ const factMetrics = [
 const newsItems = [
   {
     date: "2026.12",
+    badge: "お知らせ",
+    badgeStyle: "border-slate-300 bg-slate-100 text-slate-700",
+    title: "NEXSPACE 公式サイト（nexspace.jp）をコーポレート構成へ刷新",
+    href: "/company",
+  },
+  {
+    date: "2026.12",
     badge: "ストア配信",
     badgeStyle: "border-sky-300 bg-sky-50 text-sky-800",
     title: "クロスAIローカル記憶共有アプリ『AI Bridge』（Windows版・Chrome / Edge拡張機能）を公開",
