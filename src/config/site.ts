@@ -55,4 +55,10 @@ export const companyHistory: CompanyMilestone[] = [
     description:
       "『Built with Claude: Japan 2026』にて2日間での実装を完遂。Rust製自律防衛システム『AIMS』ショーケースをGitHubで公開し、Zennにて技術論文・記事を発表。",
   },
+  {
+    period: "2026年12月",
+    title: "『NEXSPACE AIMS』『AI Bridge』公開・公式サイト刷新",
+    description:
+      "重要フォルダ保護『NEXSPACE AIMS』およびクロスAI記憶共有『AI Bridge』（Windows版・Chrome / Edge拡張）を公開。公式サイト（nexspace.jp）をコーポレート構成へ刷新。",
+  },
 ];
