@@ -1,9 +1,9 @@
 export const headerLinks = [
   { href: "/", label: "トップ" },
   { href: "/products", label: "プロダクト" },
-  { href: "/technology", label: "技術" },
+  { href: "/products/promotion", label: "プロモーション" },
+  { href: "/technology", label: "技術・論文" },
   { href: "/company", label: "会社概要" },
-  { href: "/contact", label: "お問い合わせ" },
 ] as const;
 
 export const footerSections = [
@@ -11,6 +11,7 @@ export const footerSections = [
     title: "Products",
     links: [
       { href: "/products/aims", label: "NEXSPACE AIMS" },
+      { href: "/products/aibridge", label: "AI Bridge" },
       { href: "/products/aims-engine", label: "AIMS v0.2（aims-engine）" },
       { href: "/products/jibunsite", label: "じぶんサイト" },
       { href: "/products/denki-scope", label: "Denki Scope" },
@@ -19,6 +20,7 @@ export const footerSections = [
       { href: "/products/ngnd", label: "NGND" },
       { href: "/products/carelingual", label: "CareLingual" },
       { href: "/products/ndsm", label: "NDSM" },
+      { href: "/products/promotion", label: "プロモーション映像" },
     ],
   },
   {
@@ -41,6 +43,7 @@ export const footerSections = [
   {
     title: "Support",
     links: [
+      { href: "/company", label: "会社概要・沿革" },
       { href: "/consultation", label: "導入相談" },
       { href: "/faq", label: "Q&A" },
       { href: "/legal", label: "Legal" },

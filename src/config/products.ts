@@ -281,12 +281,12 @@ export const products: Product[] = [
 
 export const lifecycleLabels: Record<ProductLifecycle, string> = {
   public_showcase: "Public Showcase / 評価版バイナリ公開中",
-  store_available: "Microsoft Storeで購入可能",
+  store_available: "Microsoft Store 配信中",
   store_review: "GitHub公開中 / Microsoft Store審査中",
-  flagship_preparing: "提供準備・商品化設計中",
-  final_tuning: "販売用最終チューニング中",
-  development: "開発・試作中",
-  consultation: "相談受付中",
+  flagship_preparing: "提供準備・製品化設計中",
+  final_tuning: "リリース準備中 / 導入相談受付",
+  development: "研究開発・検証中",
+  consultation: "導入相談受付中",
   internal: "内部基盤",
   service_ended: "サービス終了済み",
   hidden: "非表示",

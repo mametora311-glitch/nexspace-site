@@ -11,33 +11,35 @@ export default function CompanyPage() {
   ];
 
   return (
-    <div className="mx-auto w-full max-w-4xl py-12 md:py-20">
-      <section className="mb-12 border-l-4 border-sky-500 pl-4 md:pl-6">
-        <h1 className="text-3xl font-bold tracking-tight text-slate-950 md:text-5xl">Company Profile</h1>
-        <p className="mt-2 text-slate-600">会社概要</p>
+    <div className="mx-auto w-full max-w-4xl py-12 md:py-16">
+      <section className="mb-10 border-l-4 border-sky-600 pl-4 md:pl-6">
+        <p className="text-xs font-bold uppercase tracking-wider text-sky-700">Corporate Profile</p>
+        <h1 className="mt-1 text-3xl font-extrabold tracking-tight text-slate-800 md:text-5xl">会社概要</h1>
       </section>
 
-      <section className="overflow-hidden rounded-lg border border-slate-200 bg-white">
-        <dl className="divide-y divide-slate-200">
+      <section className="overflow-hidden rounded border border-slate-300 bg-white shadow-xs">
+        <dl className="divide-y divide-slate-200 text-sm">
           {companyInfo.map((item) => (
-            <div key={item.label} className="grid grid-cols-1 px-6 py-5 sm:grid-cols-3 sm:gap-4">
-              <dt className="text-sm font-semibold text-slate-950">{item.label}</dt>
-              <dd className="mt-1 text-sm leading-relaxed text-slate-700 sm:col-span-2 sm:mt-0">{item.value}</dd>
+            <div key={item.label} className="grid grid-cols-1 sm:grid-cols-3">
+              <dt className="bg-slate-50 px-5 py-4 font-bold text-slate-700 sm:border-r sm:border-slate-200">
+                {item.label}
+              </dt>
+              <dd className="px-5 py-4 font-medium leading-relaxed text-slate-800 sm:col-span-2">{item.value}</dd>
             </div>
           ))}
         </dl>
       </section>
 
       <section className="mt-12" aria-labelledby="company-history-heading">
-        <div className="mb-6 border-l-4 border-sky-500 pl-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-sky-600">History</p>
-          <h2 id="company-history-heading" className="mt-1 text-2xl font-bold tracking-tight text-slate-950">
+        <div className="mb-6 border-l-4 border-sky-600 pl-4">
+          <p className="text-xs font-bold uppercase tracking-wider text-sky-700">History</p>
+          <h2 id="company-history-heading" className="mt-1 text-2xl font-extrabold tracking-tight text-slate-800">
             沿革・開発略歴
           </h2>
         </div>
 
-        <div className="rounded-lg border border-slate-200 bg-white p-6 md:p-8">
-          <ol className="relative space-y-8 border-l border-slate-200 pl-6 md:space-y-0 md:border-l-0 md:pl-0">
+        <div className="rounded border border-slate-300 bg-white p-6 shadow-xs md:p-8">
+          <ol className="relative space-y-8 border-l border-slate-300 pl-6 md:space-y-0 md:border-l-0 md:pl-0">
             {companyHistory.map((item, index) => (
               <li
                 key={`${item.period}-${item.title}`}
@@ -45,26 +47,26 @@ export default function CompanyPage() {
               >
                 <span
                   aria-hidden="true"
-                  className="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-sky-500 ring-4 ring-white md:hidden"
+                  className="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-sky-600 ring-4 ring-white md:hidden"
                 />
 
                 <div className="md:py-4 md:text-right">
-                  <span className="inline-block rounded bg-sky-50 px-2.5 py-0.5 text-xs font-semibold text-sky-700 md:bg-transparent md:px-0 md:py-0 md:text-sm md:font-semibold md:text-slate-600">
+                  <span className="inline-block rounded border border-sky-200 bg-sky-50 px-2.5 py-0.5 text-xs font-bold text-sky-800 md:border-0 md:bg-transparent md:px-0 md:py-0 md:text-sm md:font-semibold md:text-slate-600">
                     {item.period}
                   </span>
                 </div>
 
                 <div
-                  className={`mt-2 md:relative md:mt-0 md:border-l md:border-slate-200 md:pb-8 md:pl-8 md:pt-4 ${
+                  className={`mt-2 md:relative md:mt-0 md:border-l md:border-slate-300 md:pb-8 md:pl-8 md:pt-4 ${
                     index === companyHistory.length - 1 ? "md:pb-4" : ""
                   }`}
                 >
                   <span
                     aria-hidden="true"
-                    className="hidden md:absolute md:-left-[5px] md:top-[22px] md:block md:h-2.5 md:w-2.5 md:rounded-full md:bg-sky-500 md:ring-4 md:ring-white"
+                    className="hidden md:absolute md:-left-[5px] md:top-[22px] md:block md:h-2.5 md:w-2.5 md:rounded-full md:bg-sky-600 md:ring-4 md:ring-white"
                   />
-                  <h3 className="text-base font-bold leading-snug text-slate-950">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-700">{item.description}</p>
+                  <h3 className="text-base font-bold leading-snug text-slate-800">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{item.description}</p>
                 </div>
               </li>
             ))}
@@ -72,15 +74,15 @@ export default function CompanyPage() {
         </div>
       </section>
 
-      <section className="mt-12 rounded-lg bg-slate-950 p-6 text-white md:p-8">
+      <section className="mt-12 rounded border border-slate-700 bg-slate-800 p-6 text-white shadow-xs md:p-8">
         <h2 className="text-xl font-bold">Our Vision</h2>
-        <p className="mt-4 text-sm leading-relaxed text-slate-300 md:text-base">
+        <p className="mt-4 text-sm leading-relaxed text-slate-200 md:text-base">
           {siteConfig.mission}
         </p>
       </section>
 
       <div className="mt-8">
-        <Link href="/contact" className="inline-flex rounded-full bg-sky-600 px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-sky-700">
+        <Link href="/contact" className="inline-flex rounded bg-sky-700 px-6 py-3 text-xs font-bold text-white transition-colors hover:bg-sky-800">
           お問い合わせはこちらから
         </Link>
       </div>
