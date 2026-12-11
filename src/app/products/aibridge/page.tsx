@@ -14,8 +14,8 @@ const product = products.find((item) => item.slug === "aibridge");
 const MS_STORE_URL = "https://apps.microsoft.com/detail/9PKZWH31VPFJ?hl=ja-jp&gl=JP";
 const CHROME_STORE_URL =
   "https://chromewebstore.google.com/detail/lmeimkkckipddnopfphemgjdoakkjdoe";
-// Edge アドオンの個別詳細 URL へ差し替える場合は下の 1 行のみ変更してください。
-const EDGE_STORE_URL = "https://microsoftedge.microsoft.com/addons/search/AI%20Bridge?hl=ja-JP";
+const EDGE_STORE_URL =
+  "https://microsoftedge.microsoft.com/addons/detail/bleijbafeihbblbepmliponlgejmbehb";
 
 const mcpApps = [
   {
@@ -223,19 +223,19 @@ export default function AiBridgeProductPage() {
           </div>
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
             <p className="text-sm font-bold text-slate-950">Microsoft Edge をお使いの場合</p>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-700">
-              Microsoft Edge アドオンの「AI Bridge」（提供元：NEXSPACE）ページから「取得」をクリックします。
-            </p>
-            <div className="mt-3">
-              <a
-                href={EDGE_STORE_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
-              >
-                Edge アドオンストアで「AI Bridge」を探す
-              </a>
-            </div>
+              <p className="mt-1.5 text-sm leading-relaxed text-slate-700">
+                Microsoft Edge アドオンの「AI Bridge」ページから「取得」をクリックします。
+              </p>
+              <div className="mt-3">
+                <a
+                  href={EDGE_STORE_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex rounded-full bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
+                >
+                  Edge アドオンストアを開く
+                </a>
+              </div>
           </div>
         </div>
         <p className="mt-4 text-sm leading-relaxed text-slate-700">
